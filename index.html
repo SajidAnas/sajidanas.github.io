@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anas Sajid — Software Engineer</title>
+  <meta name="description" content="Anas Sajid, computer science student at Toronto Metropolitan University. Software engineering experience and projects in distributed systems, search and computer vision.">
+  <link rel="icon" href="assets/as.svg">
+  <link rel="preload" href="assets/geist.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/skyline.css">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try { if(localStorage.getItem('theme')==='light') document.documentElement.classList.add('light') } catch {}
+  </script>
+</head>
+<body id="top">
+<a class="skip" href="#experience">Skip to experience</a>
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a href="#top" class="brand" aria-label="Anas Sajid, back to top">AS</a>
+    <a href="#experience">Experience</a><a href="#projects">Projects</a>
+    <button id="theme" hidden type="button" aria-label="Switch to light mode">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+        <g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19m0-14-1.5 1.5m-11 11L5 19"/></g>
+        <path class="moon" d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/>
+      </svg>
+    </button>
+  </nav>
+</header>
+<main>
+  <div class="intro wrap">
+    <h1>Anas Sajid</h1>
+    <p>Computer Science @ Toronto Metropolitan University</p>
+    <div class="links">
+      <a href="https://github.com/SajidAnas">GitHub</a>
+      <a href="https://www.linkedin.com/in/anas-sajid1/">LinkedIn</a>
+      <a href="mailto:s1sajid@torontomu.ca">Email</a>
+      <a href="resume.pdf" class="out" target="_blank" rel="noopener" aria-label="Résumé (PDF, opens in a new tab)">Résumé</a>
+    </div>
+    <div class="sky" aria-hidden="true"><div class="city"></div></div>
+  </div>
+  <section id="experience"><div class="wrap">
+    <h2>Experience</h2>
+    <article>
+      <img class="mark" src="assets/clio.jpg" width="45" height="45" alt="">
+      <div><h3>Clio</h3><p class="role">Software Engineer Intern</p></div>
+      <div class="dates">Sep 2026 – Present</div>
+      <div class="detail">
+        <p>Improved background jobs and distributed tracing across services that exchange events through Kafka.</p>
+        <ul><li>Ruby on Rails</li><li>Kafka</li><li>MongoDB</li><li>Sidekiq</li><li>Datadog</li></ul>
+      </div>
+    </article>
+    <article>
+      <img class="mark food" src="assets/food.png" width="45" height="45" alt="">
+      <div><h3>Food For Good</h3><p class="role">Software Developer Intern</p></div>
+      <div class="dates">Jan 2026 – Apr 2026</div>
+      <div class="detail">
+        <p>Built financial reporting for more than 5,000 weekly orders and a search tool for internal documents.</p>
+        <ul><li>Node.js</li><li>Express</li><li>MySQL</li><li>Vertex AI</li><li>Pinecone</li></ul>
+      </div>
+    </article>
+    <article>
+      <img class="mark" src="assets/phac.jpg" width="45" height="45" alt="">
+      <div><h3>Public Health Agency of Canada</h3><p class="role">Software Engineering Intern</p></div>
+      <div class="dates">May 2024 – Apr 2025</div>
+      <div class="detail">
+        <p>Automated the conversion of over 150 Word documents into e-learning modules and built checks for the generated pages.</p>
+        <ul><li>Python</li><li>BeautifulSoup</li><li>HTML</li><li>JavaScript</li></ul>
+      </div>
+    </article>
+    <article>
+      <img class="mark" src="assets/tmad.jpg" width="45" height="45" alt="">
+      <div><h3>Toronto Metropolitan Aero Design</h3><p class="role">R&amp;D Software Engineer</p></div>
+      <div class="dates">Sep 2024 – Apr 2025</div>
+      <div class="detail">
+        <p>Optimized object detection on a Raspberry Pi to process up to six frames per second within its power and memory limits.</p>
+        <ul><li>OpenCV</li><li>YOLOv8</li><li>Raspberry Pi</li></ul>
+      </div>
+    </article>
+  </div></section>
+  <section id="projects"><div class="wrap">
+    <h2>Selected projects</h2>
+    <article>
+      <h3><a class="out" href="https://smartsift.tech">SmartSift</a></h3>
+      <p>A full-text search engine I built in Go. It handles phrase and fuzzy searches while new documents are being indexed.</p>
+      <ul><li>Go</li><li>Next.js</li><li>Docker</li><li>GitHub Actions</li></ul>
+    </article>
+    <article>
+      <h3><a class="out" href="https://github.com/SajidAnas/ChronoForge">ChronoForge</a></h3>
+      <p>A distributed job queue that uses PostgreSQL to schedule work and recover interrupted jobs. In local tests, 16 workers processed about 2,700 jobs per second.</p>
+      <ul><li>Java 21</li><li>Spring Boot</li><li>PostgreSQL</li><li>Docker</li></ul>
+    </article>
+    <article>
+      <h3><a class="out" href="https://github.com/SajidAnas/CPS843-Final-Project-Traffic-Sign-Detection">Traffic sign detection</a></h3>
+      <p>A computer vision model trained to locate and classify road signs using the UC San Diego LISA dataset.</p>
+      <ul><li>Python</li><li>YOLOv8</li></ul>
+    </article>
+    <a class="out more" href="https://github.com/SajidAnas?tab=repositories">More on GitHub</a>
+  </div></section>
+</main>
+<footer><div class="wrap"><span>© <span id="year">2026</span> Anas Sajid</span><a href="#top">Back to top ↑</a></div></footer>
+<script>
+  const theme = document.querySelector('#theme')
+  const modes = document.documentElement.classList
+  function label() {
+    theme.setAttribute('aria-label', modes.contains('light') ? 'Switch to dark mode' : 'Switch to light mode')
+  }
+  theme.hidden = false
+  label()
+  theme.addEventListener('click', () => {
+    const light = modes.toggle('light')
+    label()
+    try { localStorage.setItem('theme', light ? 'light' : 'dark') } catch {}
+  })
+  document.getElementById('year').textContent = new Date().getFullYear()
+</script>
+</body>
+</html>
+
