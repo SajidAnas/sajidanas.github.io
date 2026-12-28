@@ -58,6 +58,10 @@ article p {font-size:14.5px;color:var(--body);max-width:65ch}
 .detail {grid-column:2/-1}
 ul {display:flex;flex-wrap:wrap;gap:6px;padding:0;list-style:none;margin-top:14px}
 li {font-size:12px;line-height:1.5;background:var(--chip);border:1px solid var(--line);border-radius:5px;padding:2px 7px}
+.project-title {display:flex;align-items:center;gap:14px}
+.demo {display:inline-flex;align-items:center;padding:4px 10px;border:1px solid var(--line);border-radius:6px;background:var(--chip);font-size:13px;font-weight:500}
+.demo:hover,.demo:focus-visible {border-color:currentColor}
+@media(pointer:coarse){.demo {min-height:44px}}
 #projects p {margin-top:8px}
 .more {display:inline-block;font-size:14px;padding:8px 0 22px}
 footer {border:none;font-size:13px}
