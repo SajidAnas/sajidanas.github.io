@@ -32,6 +32,7 @@ nav {height:72px;gap:30px;font-size:14px;color:var(--muted)}
 .intro {position:relative;isolation:isolate;padding-block:88px 84px}
 h1 {font-size:clamp(44px,8.2vw,68px);font-weight:630;letter-spacing:-.055em;line-height:1.1}
 .intro p {font-size:clamp(14px,1.9vw,16px);color:var(--muted);margin:13px 0 23px;letter-spacing:-.01em}
+.graduation {display:block;margin-top:4px;font-size:14px}
 .links {gap:clamp(15px,3.5vw,28px);font-size:14px;font-weight:500}
 .links a {padding:10px 0}
 .out::after {content:'↗';font-family:Arial,sans-serif;display:inline-block;margin-left:.36em;color:var(--purple);transition:transform .16s}
@@ -58,10 +59,10 @@ article p {font-size:14.5px;color:var(--body);max-width:65ch}
 .detail {grid-column:2/-1}
 ul {display:flex;flex-wrap:wrap;gap:6px;padding:0;list-style:none;margin-top:14px}
 li {font-size:12px;line-height:1.5;background:var(--chip);border:1px solid var(--line);border-radius:5px;padding:2px 7px}
-.project-title {display:flex;align-items:center;gap:14px}
-.demo {display:inline-flex;align-items:center;padding:4px 10px;border:1px solid var(--line);border-radius:6px;background:var(--chip);font-size:13px;font-weight:500}
-.demo:hover,.demo:focus-visible {border-color:currentColor}
-@media(pointer:coarse){.demo {min-height:44px}}
+.project-title {display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px}
+.project-link {display:inline-flex;align-items:center;padding:4px 10px;border:1px solid var(--line);border-radius:6px;background:var(--chip);font-size:13px;font-weight:500}
+.project-link:hover,.project-link:focus-visible {border-color:currentColor}
+@media(pointer:coarse){.project-link {min-height:44px}}
 #projects p {margin-top:8px}
 .more {display:inline-block;font-size:14px;padding:8px 0 22px}
 footer {border:none;font-size:13px}
